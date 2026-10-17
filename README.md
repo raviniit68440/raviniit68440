@@ -16,7 +16,7 @@
 
 ### Azure DevSecOps Lead | AI Engineering Enthusiast | Exploring AIOps, MLOps & Generative AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=0078D4&center=true&vCenter=true&random=false&width=850&lines=Azure+DevSecOps+Lead;9.4%2B+Years+of+IT+Experience;Terraform+%7C+Azure+DevOps+%7C+GitHub+Actions;AKS+%7C+Docker+%7C+Kubernetes;Infrastructure+Automation;Cloud+Security;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=1000&color=0078D4&center=true&vCenter=true&random=false&width=850&lines=Azure+DevSecOps+Lead;9%2B+Years+of+IT+Experience;Terraform+%7C+Azure+DevOps+%7C+GitHub+Actions;AKS+%7C+Docker+%7C+Kubernetes;Infrastructure+Automation;Cloud+Security;Always+Learning+New+Technologies" />
 
 <br>
 
@@ -39,7 +39,7 @@
 
 # 💎 About Me
 
-I'm an **Azure DevSecOps Lead** with **9.4+ years of IT experience**, specializing in designing **secure, scalable, and automated cloud platforms on Microsoft Azure**.
+I'm an **Azure DevSecOps Lead** with **9+ years of IT experience**, specializing in designing **secure, scalable, and automated cloud platforms on Microsoft Azure**.
 
 I enjoy building **production-grade CI/CD pipelines, Infrastructure as Code, Kubernetes platforms, DevSecOps automation, cloud governance, enterprise landing zones, and zero-public-exposure architectures**.
 
@@ -81,7 +81,7 @@ I enjoy building **production-grade CI/CD pipelines, Infrastructure as Code, Kub
 # 🎯 Professional Highlights
 
 - 🏢 **Azure DevSecOps Lead**
-- ⏳ **9.4+ Years of IT Experience**
+- ⏳ **9+ Years of IT Experience**
 - ☁️ Microsoft Azure Specialist
 - 🏗 Terraform Enterprise Architectures
 - 🔐 Secure CI/CD & DevSecOps Automation
