@@ -94,17 +94,22 @@ I enjoy building **production-grade CI/CD pipelines, Infrastructure as Code, Kub
 
 ## ☁️ Enterprise Azure Cloud & CAF Portfolio
 
-Production-grade **Azure Terraform** repositories built with **Cloud Adoption Framework (CAF)** standards, **Zero-Trust** security, **GitHub Actions (OIDC)**, **Azure DevOps** pipelines, and full **SAST / SCA / DAST** (`tfsec`, `checkov`, `bandit`, `semgrep`, `pip-audit`, `trivy`, `OWASP ZAP`):
+![Terraform](https://img.shields.io/badge/Terraform-%3E%3D1.9.0-623CE4?style=flat-square&logo=terraform)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-CAF%20Aligned-0078D4?style=flat-square&logo=microsoftazure)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions%20OIDC%20%7C%20ADO-2088FF?style=flat-square&logo=githubactions)
+![Security](https://img.shields.io/badge/DevSecOps-SAST%20%7C%20SCA%20%7C%20DAST-2ea44f?style=flat-square)
 
-| Domain | Repository | Key Highlights |
+Production-grade **Azure Terraform** repositories engineered with **Cloud Adoption Framework (CAF)** standards, **Zero-Trust** security baselines (CIS Azure / NIST SP 800-53), **OIDC** passwordless deployments, and automated **SAST / SCA / DAST** gates (`tfsec`, `checkov`, `bandit`, `semgrep`, `pip-audit`, `trivy`, `OWASP ZAP`).
+
+| Domain | Repository | Architecture & Production Highlights |
 |---|---|---|
-| **CAF Landing Zone** | [azure-caf-landing-zone-prod](https://github.com/raviniit68440/azure-caf-landing-zone-prod) | Management Groups (`Platform`, `LandingZones`, `Sandbox`), Hub-and-Spoke VNet, Firewall & Bastion Subnets |
-| **CAF Migration** | [azure-caf-migration-prod](https://github.com/raviniit68440/azure-caf-migration-prod) | All 4 CAF Migration Phases: Assess, Migrate/Modernize, Cutover/Optimize, Govern/Secure |
-| **FinOps** | [azure-terraform-finops-prod](https://github.com/raviniit68440/azure-terraform-finops-prod) | Consumption Budgets, Storage Lifecycle Tiering (30/90/365d), FinOps Telemetry API |
-| **DevSecOps** | [azure-terraform-devsecops-prod](https://github.com/raviniit68440/azure-terraform-devsecops-prod) | Key Vault (RBAC + Purge Protection), Log Analytics, Microsoft Sentinel, Security Posture API |
-| **GitOps** | [azure-terraform-gitops-prod](https://github.com/raviniit68440/azure-terraform-gitops-prod) | AKS (OIDC + Workload Identity + Autoscaling), ACR (`AcrPull` RBAC), GitOps Workload API |
-| **MLOps** | [azure-terraform-mlops-prod](https://github.com/raviniit68440/azure-terraform-mlops-prod) | Azure ML Workspace, ADLS Gen2, Key Vault, App Insights, MLOps Inference API |
-| **AIOps** | [azure-terraform-aiops-prod](https://github.com/raviniit68440/azure-terraform-aiops-prod) | Azure OpenAI (`Cognitive Account`), Log Analytics, Monitor Action Groups, Incident Triage API |
+| 🏗️ **CAF Landing Zone** | [azure-caf-landing-zone-prod](https://github.com/raviniit68440/azure-caf-landing-zone-prod) | Management Groups (`Platform`, `LandingZones`, `Sandbox`), Hub-and-Spoke VNet, Firewall & Bastion Subnets |
+| 🚀 **CAF Migration** | [azure-caf-migration-prod](https://github.com/raviniit68440/azure-caf-migration-prod) | End-to-end 4-Phase CAF Migration: Assess/Discover, Migrate/Modernize, Cutover/Optimize, Govern/Secure |
+| 💰 **FinOps** | [azure-terraform-finops-prod](https://github.com/raviniit68440/azure-terraform-finops-prod) | Consumption Budgets (80%/100% alerts), Storage Lifecycle Tiering (30/90/365d), FinOps Telemetry API |
+| 🔐 **DevSecOps** | [azure-terraform-devsecops-prod](https://github.com/raviniit68440/azure-terraform-devsecops-prod) | Key Vault (RBAC + Purge Protection), Log Analytics (90d), Microsoft Sentinel, Security Posture API |
+| ⚙️ **GitOps** | [azure-terraform-gitops-prod](https://github.com/raviniit68440/azure-terraform-gitops-prod) | AKS (OIDC + Workload Identity + Autoscaling), ACR (`AcrPull` RBAC, admin disabled), GitOps Workload API |
+| 🧠 **MLOps** | [azure-terraform-mlops-prod](https://github.com/raviniit68440/azure-terraform-mlops-prod) | Azure ML Workspace, ADLS Gen2 (`TLS 1.2+`), Key Vault, App Insights, MLOps Inference API |
+| 🤖 **AIOps** | [azure-terraform-aiops-prod](https://github.com/raviniit68440/azure-terraform-aiops-prod) | Azure OpenAI (`Cognitive Account`), Log Analytics, Monitor Action Groups, Incident Triage API |
 
 ---
 
